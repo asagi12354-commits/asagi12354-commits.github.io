@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:26:00.003Z",
+  "updatedAt": "2026-12-03T21:31:45.023Z",
   "platforms": {
     "leetcode": {
       "enable": true,
@@ -13,7 +13,7 @@
         "hard": 0
       },
       "ranking": null,
-      "fetchedAt": "2026-12-02T17:25:59.998Z"
+      "fetchedAt": "2026-12-03T21:31:45.017Z"
     },
     "luogu": {
       "enable": true,
@@ -562,6 +562,12 @@
     },
     {
       "date": "2026-12-02",
+      "leetcodeSolved": 7,
+      "luoguSolved": 18,
+      "total": 25
+    },
+    {
+      "date": "2026-12-03",
       "leetcodeSolved": 7,
       "luoguSolved": 18,
       "total": 25
